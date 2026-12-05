@@ -7,23 +7,23 @@ class Trix < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/leofle/trix/releases/download/v1.7.12/trix-aarch64-apple-darwin.tar.gz"
-      sha256 "c02fa1ad05fbe8eb0b0be4fdb82f5bc720ee453e5544313c27c2c6f680a24600"
+      url "https://github.com/leofle/trix/releases/download/v1.7.13/trix-aarch64-apple-darwin.tar.gz"
+      sha256 "46ad6d87a5f41f42bce896dc1dbbf314d168164baa78ebc29850fbef8af410fa"
     end
     on_intel do
-      url "https://github.com/leofle/trix/releases/download/v1.7.12/trix-x86_64-apple-darwin.tar.gz"
-      sha256 "1bf81bdb499fd2d71d0d0e8e497425cf7edddb0af033cc7af6fa3f254ec72cb7"
+      url "https://github.com/leofle/trix/releases/download/v1.7.13/trix-x86_64-apple-darwin.tar.gz"
+      sha256 "a42ef4b27552e1f2d6194fd2db7d23b4dadf2498d7405b2a79562df9a182b75d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/leofle/trix/releases/download/v1.7.12/trix-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "15386a5fa6966b34b5cb45dbe7e6ba1b3b7282e585f62dd3d69c844d221cc875"
+      url "https://github.com/leofle/trix/releases/download/v1.7.13/trix-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "355c933f7f3d27a55931fb65ac66d39714db045492a1a71da431a750ac1ae353"
     end
     on_intel do
-      url "https://github.com/leofle/trix/releases/download/v1.7.12/trix-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3647302b25185ee662ca3ceaaa74c45732b6c1a1a87a50bcbb3ea6a00ee9d3cf"
+      url "https://github.com/leofle/trix/releases/download/v1.7.13/trix-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "cabc50d77eb3d282caea0026687d1840b6b47ab9d6a5e4d3572547a818e2719f"
     end
   end
 
